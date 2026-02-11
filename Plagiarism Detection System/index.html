@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Plagiarism Shield</title>
+    <link rel="stylesheet" href="css/style.css">
+   <link rel="stylesheet" href="css/404.css">
+
+
+
+</head>
+<body>
+
+<div class="main-card">
+
+    <div class="navbar">
+        <div class="logo">🛡️ PLAGIARISM SHIELD</div>
+        <div class="nav-links">
+            <a href="about.html">About</a>
+            <a href="#">Contact</a>
+        </div>
+    </div>
+
+    <div class="content">
+        <div class="left">
+            <h1>DETECT ORIGINALITY.<br>ENSURE INTEGRITY.</h1>
+            <p>Instantly scan documents for potential plagiarism.</p>
+        </div>
+
+        <div class="right">
+            <div class="upload-box" id="drop-area">
+                <div class="upload-content">
+                    <div class="upload-icon">☁️</div>
+                    <p>Drag & drop your document here</p>
+                    <span>or Browse files</span>
+                    <input type="file" id="fileInput">
+                </div>
+            </div>
+
+            <button class="scan-btn" onclick="simulateScan()">
+                SCAN FOR PLAGIARISM
+            </button>
+        </div>
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+<!-- FIREBASE COMPATT SDK  -->
+
+<!-- Firebase Compat SDK -->
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-analytics-compat.js"></script>
+
+<script>
+const firebaseConfig = {
+  apiKey: "AIzaSyDc3-hU6SnMQwpcMyaXRBUIKJWLBmv-2HY",
+  authDomain: "plagiarism-shield.firebaseapp.com",
+  projectId: "plagiarism-shield",
+  storageBucket: "plagiarism-shield.firebasestorage.app",
+  messagingSenderId: "665455749582",
+  appId: "1:665455749582:web:74c2d8e8364f41ef09639f",
+  measurementId: "G-K7CGFKBCC3"
+};
+
+// Initialize Firebase
+firebase.initializeApp(firebaseConfig);
+const db = firebase.firestore();
+</script>
+
+</body>
+</html>
